@@ -1,4 +1,15 @@
 # Cloudflare-Socks5/Http本地代理脚本
+
+## Claw Cloud 容器化部署（VLESS + WS + Cloudflare Tunnel）
+
+仓库已提供可直接构建的容器模板：`claw-cloud/`。
+
+- Dockerfile：`claw-cloud/Dockerfile`
+- 说明文档：`claw-cloud/README.md`
+- 入口脚本：`claw-cloud/entrypoint.sh`
+
+适合在 Claw Cloud 等容器平台部署“自愈式” VLESS + WS + Cloudflare Tunnel。
+
 ### 支持基于Workers域名、Pages域名、自定义域名
 ### 可选 ECH-TLS、普通TLS、无TLS 三种代理模式，应对各种阻断封杀
 
